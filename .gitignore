@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+.ruff_cache/
+
+# FreeCAD backups and generated test documents
+*.FCBak
+*.FCStd1
+*.FCStd2
+backup/
+
+# Generated meshes (scripts/two-way-thread.py --out)
+exports/
+
+# OS cruft
+.DS_Store
+Thumbs.db

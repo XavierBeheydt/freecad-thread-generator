@@ -1,0 +1,10 @@
+# Macros are Python text; meshes, CAD files and images are binary.
+*.FCMacro text eol=lf diff=python
+*.FCStd   binary
+*.3mf     binary
+*.stl     binary
+*.step    binary
+*.stp     binary
+*.png     binary
+*.jpg     binary
+*.jpeg    binary
