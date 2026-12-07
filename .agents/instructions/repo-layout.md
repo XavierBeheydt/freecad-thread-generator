@@ -11,6 +11,7 @@ nothing fits, ask instead of adding a top-level directory.
 | `.agents/instructions/`      | Agent instructions, style guides in `style/`                   |
 | `.agents/skills/`            | Skills, one directory per skill                                |
 | `.claude/skills`             | Link to `.agents/skills`, so Claude Code finds the same skills |
+| `.worktrees/`                | Git worktrees, ignored by git (see `repo-workflow.md`)         |
 
 Root files: `.editorconfig`, `.gitattributes`, `.gitignore`, `AGENTS.md`,
 `LICENSE`, `README.md`, `ruff.toml`. `exports/`, the default output of the

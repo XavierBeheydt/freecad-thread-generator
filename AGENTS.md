@@ -37,7 +37,7 @@ commits. Interactive exchanges with the user use the user's language.
 
 ## Repository Workflow
 
-Commits, directly on `main`: read
+Branches, worktrees and commits: read
 [repo-workflow.md](.agents/instructions/repo-workflow.md) before any git
 operation.
 

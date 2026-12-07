@@ -15,3 +15,6 @@ exports/
 # OS cruft
 .DS_Store
 Thumbs.db
+
+# Git worktrees (see .agents/instructions/repo-workflow.md)
+.worktrees/
