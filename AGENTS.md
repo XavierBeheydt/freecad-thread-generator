@@ -80,7 +80,7 @@ comment syntax and after the shebang if there is one. Docs and Markdown,
 generated files and files that can't hold comments have none.
 
 - `Copyright (c) <year> Beheydt.DEV <xavier.beheydt@gmail.com>` then
-  `SPDX-License-Identifier: LGPL-2.1-or-later` (see [LICENSE](LICENSE)).
+  `SPDX-License-Identifier: MIT` (see [LICENSE](LICENSE)).
 - Then, if useful, a `Doc:` line linking the documentation of the format or
   the tool the file configures.
 - `<year>` is the current year.

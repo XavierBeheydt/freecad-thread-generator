@@ -125,4 +125,4 @@ geometry here is generated from scratch.
 
 ## License
 
-[LGPL-2.1-or-later](LICENSE), like FreeCAD.
+[MIT](LICENSE): free to use, modify and share, as long as the copyright notice (credit to the author) is kept.

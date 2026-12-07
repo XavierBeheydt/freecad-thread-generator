@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # Copyright (c) 2026 Beheydt.DEV <xavier.beheydt@gmail.com>
-# SPDX-License-Identifier: LGPL-2.1-or-later
+# SPDX-License-Identifier: MIT
 # /// script
 # requires-python = ">=3.9"
 # dependencies = ["numpy"]
